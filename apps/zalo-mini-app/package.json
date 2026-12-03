@@ -1,0 +1,36 @@
+{
+  "name": "greenhouse-zalo-mini-app",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "GreenHouseVN ERP – Zalo Mini App (đại lý + nhân sự), dùng chung Backend API",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "vite --port 3001 --host",
+    "start": "zmp start",
+    "build": "tsc --noEmit && vite build && node scripts/sync-app-config.mjs",
+    "typecheck": "tsc --noEmit",
+    "preview": "vite preview --port 3001",
+    "deploy": "zmp deploy"
+  },
+  "dependencies": {
+    "@tanstack/react-query": "^5.108.4",
+    "dayjs": "^1.11.23",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.30.6",
+    "zmp-sdk": "^2.54.0",
+    "zmp-ui": "1.11"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.32",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "typescript": "5.9",
+    "vite": "^5.4.21",
+    "zmp-cli": "^4.0.7",
+    "zmp-vite-plugin": "^1.1.6"
+  }
+}
